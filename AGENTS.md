@@ -14,14 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:site-nav`: `.nav__menu` `.m-btn__label` `.nav__list` `data-open-label`
-  - `section-script:passes`: `.ps__switch` `data-tier` `.ps__price`
-  - `scene-script:opening`: `.op__stage` `.op-window`
-  - `scene-script:strands`: `.st__list` `.st__item` `.st__cut`
-  - `scene-script:premiere`: `.pr__frame` `.pr__word`
-  - `scene-script:venues`: `.vn__stage` `.vn__track`
+- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits.
 - `style="--len:N"` = characters in that display line, spaces included: `Cut Short` is 9, `In competition` is 14, `The jury` is 8, `Venues` is 6, `Questions` is 9, `Passes` is 6, `Write to us` is 11.
 - The page ships with no JavaScript libraries. Motion is CSS scroll-driven animations switched on by one small gate script in the head that sets data-8b-live; keep that script and the inline motion kit at the end of the body, the scene styles and the scene scripts together, since each scene reads classes and variables that its script writes (the opening window insets, the pill size of the opening night frame, the room height of the venues row).
 - The strands list is built for up to eight rows: the scene CSS addresses rows 1 to 8 by position, and its script clones each name into a lower half, so keep the name inside the span with class st__cut. The venues row is three panels in a grid until the scene turns it into one row.

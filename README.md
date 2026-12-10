@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make it the site for <my festival: name, city, dates and edition, strands with days, films with directors and slots, jury, venues with addresses, passes and prices, submission rules and deadlines, ticket link>. Replace the films, people, prices and photos first; set each big heading's --len to its character count. Keep the head gate script, the motion kit, the data-8b-section, data-8b-motion, data-8b-split and data-8b-items attributes and at most eight strands; add no animation library. Never invent dates, prices, addresses or contacts; ask me.
 ```
 
-A film festival website template for Claude Code starts well when you hand the agent the facts only the festival has: name, city, dates, edition, films with directors, runtimes and slots, strands and their days, jurors, venue addresses, prices, concessions and submission deadlines. Vibe coding then means swapping text and stills. Keep the strands to eight at most, because the CSS addresses them by position, and keep four jurors, which the grid is built for.
+A film festival website template for Claude Code works well if the agent gets what only the festival knows: name, city, dates, edition, films with directors, runtimes and slots, strands and their days, jurors, venue addresses, prices, concessions and submission deadlines. Writers' gatherings with a prize shortlist have [a five-day readings festival site](https://8b.com/templates/longhand/). Vibe coding then means swapping text and stills. Keep the strands to eight at most, because the CSS addresses them by position, and keep four jurors, which the grid is built for.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=film-festival-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -36,8 +36,8 @@ No agent? Click **[Use this template](https://github.com/new?template_name=film-
 - **Navigation**: fixed top bar: wordmark, five section links, Get a pass button; hides on scroll down; full-screen phone menu. The bar gets a dark fill after 40px of scroll, slides away on a scroll down after 120px and returns on a scroll up.
 - **Cut Short**: two screens: the festival name with a film still showing through the second word, an info row and a pass button; then the still full screen with a statement and a submissions card. On load Cut slides in from the left, the Short window opens from a slit and the info row rises in turn; scrolling on, the window grows from the word to the whole screen, the letters swell and dissolve, and the same still becomes the second screen.
 - **Manifesto**: a two-sentence statement lit word by word, a portrait and two short paragraphs signed by the festival director. The statement starts in dim grey and an ember edge passes through it word by word, leaving each word white, and back again on a scroll up.
-- **In competition**: four featured competition films, each with runtime, director, logline, screening slot and a still (demo: Last Orders at the Lucky Star, Whiteout, Hold Your Breath, The Long Way from Fintry). As each film row passes, its still opens from a letterbox slit to a rounded frame while the picture settles from a zoom, and the orange bar fills across the credits.
-- **Strands**: a panel with the eight programme strands as large names with their days in brackets. Each strand name splits into an upper and a lower half that start offset in opposite directions and slide into one line as the row reaches the middle of the screen.
+- **In competition**: four featured competition films, each with runtime, director, logline, screening slot and a still (demo: Last Orders at the Lucky Star, Whiteout, Hold Your Breath, The Long Way from Fintry). As each film row passes, its still opens from a letterbox slit into a rounded frame, the picture easing in from a zoom, and the orange bar fills across the credits.
+- **Strands**: a panel with the eight programme strands as large names with their days in brackets. Each strand name splits into an upper and a lower half that start offset in opposite directions and slide into one line once the row is level with the centre of the viewport.
 - **Opening Night**: opening night as a pinned screen: a small pill of a still widens to the full frame while the words Opening and Night travel to the edges, then the film's details. The section holds for about one screen of scroll while a pill of a still widens to the full frame and the words Opening and Night travel to its edges, then the film details rise in.
 - **The jury**: four jurors as portraits with name, role and city, and a quote each; portraits develop from negative to positive. Each portrait starts as an inverted greyscale negative and turns to colour in turn as the row crosses the screen.
 - **Made something under twenty minutes? Send it to us.**: call for entries: statement, rules, a Submit button, a photo and three numbered steps with dates. The heading is cut in, the photo opens from a slit and each step's rule draws itself from the left, once as they arrive.
@@ -65,14 +65,14 @@ No agent? Click **[Use this template](https://github.com/new?template_name=film-
 Not as shipped. The two buy buttons and the Submit a film button open emails, and there is no form, cart or payment. Point them at your ticket shop and your submissions platform, such as FilmFreeway, or keep the mailto links for a small festival.
 
 **Can I get a festival site like this without editing code?**  
-Yes. [8B's AI website builder](https://8b.com/) designs a new site from a sentence about your festival, in its own design rather than this template. Designing and restyling are free; publishing with hosting, HTML export and AI edits in chat are on Pro at $9 a month billed yearly. It also runs inside Claude and ChatGPT.
+Yes. Write one sentence about your screenings and jury for [8B's AI website builder](https://8b.com/) and it creates a new site with a look of its own, not this template's. Pro, which adds hosting for publishing, HTML export and AI edits in chat, is $9 a month billed yearly. Designing and restyling cost nothing. It runs inside Claude and ChatGPT.
 
-**Does it work on phones, in every browser and with reduced motion?**  
-Yes. Below 900px the links fold into a full-screen menu. Without scroll-driven animation support, Firefox today, you get the finished layout and ordinary scrolling, with only the title's load-in and the still's slow drift; reduced motion drops those too. Without JavaScript the menu button and price switch stop working, standard prices stay and the FAQ still opens.
+**Is it usable on a phone, in any browser, and for visitors who ask for reduced motion?**  
+Yes. Under 900px the nav collapses into a full-screen menu. Browsers without scroll-driven animation support, Firefox today, get the finished layout and ordinary scrolling, with only the title's load-in and the still's slow drift; reduced motion drops those too. Without JavaScript the menu button and price switch stop working, standard prices stay and the FAQ still opens.
 
 ## Is it the right base?
 
-Choose it when the festival sells a short run of days, passes and entries, and the pitch is a dark room. This build is light: the same look and scroll behaviour, no JavaScript libraries and no script from a CDN, about 24 KB gzipped in one file against about 72 KB and four extra requests for the GSAP build. A cinema with a weekly timetable fits the [independent cinema](https://8b.com/templates/halide/) template better. Tickets are email links, with no checkout.
+Choose it when the festival sells a short run of days, passes and entries, and the pitch is a dark room. This build is light: it looks and scrolls alike yet weighs about 24 KB gzipped in one file, against about 72 KB plus four more requests for the GSAP build, with neither a JavaScript library nor any script fetched from a CDN. A cinema with a weekly timetable fits the [independent cinema](https://8b.com/templates/halide/) template better. Tickets are email links, with no checkout.
 
 ## Before you publish
 
@@ -80,9 +80,9 @@ Choose it when the festival sells a short run of days, passes and entries, and t
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 91 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 91 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 80 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 79 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
 ## License
 
