@@ -1,0 +1,18 @@
+/* section:manifesto: from the HTML version's <style data-8b-part="section:manifesto"> block */
+@layer template.sections {
+#manifesto { padding-block: var(--space-2); }
+#manifesto .mf__grid { display: grid; grid-template-columns: minmax(160px, 1fr) 4fr; gap: 24px; padding-top: 18px; border-top: 1px solid var(--color-6); }
+#manifesto .mf__note { padding-top: 0.7em; color: var(--color-4); }
+#manifesto .mf__statement { max-width: 20em; }
+#manifesto .mf__aside { display: grid; grid-template-columns: minmax(160px, 1fr) 1.6fr 1.6fr 0.8fr; gap: 24px; margin-top: clamp(48px, 6vw, 88px); align-items: start; }
+#manifesto .mf__photo { grid-column: 1; aspect-ratio: 3 / 4; border-radius: var(--radius-1); overflow: hidden; max-width: 220px; }
+#manifesto .mf__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 72% 30%; }
+#manifesto .mf__copy { display: grid; gap: 20px; justify-items: start; color: var(--color-4); }
+#manifesto .mf__sign { display: grid; gap: 4px; color: var(--color-2); }
+@media (max-width: 760px) {
+  #manifesto .mf__grid { grid-template-columns: 1fr; gap: 14px; }
+  #manifesto .mf__note { padding-top: 0; }
+  #manifesto .mf__aside { grid-template-columns: 1fr; gap: 28px; }
+  #manifesto .mf__photo { max-width: 150px; }
+}
+}

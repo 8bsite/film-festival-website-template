@@ -1,0 +1,13 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact { padding-bottom: clamp(48px, 6vw, 88px); }
+#contact .ct__panel { padding: clamp(28px, 4vw, 56px) clamp(18px, 2.4vw, 32px); }
+#contact .ct__title { font-size: min(13vw, calc((100vw - 2 * var(--space-1) - 2 * clamp(18px, 2.4vw, 32px)) / (var(--len) * 0.5))); padding-bottom: clamp(28px, 4vw, 56px); border-bottom: 1px solid var(--color-6); }
+#contact .ct__grid { display: grid; grid-template-columns: 1.4fr 2fr; gap: 24px 48px; padding-top: 24px; }
+#contact .ct__line { max-width: 18em; }
+#contact .ct__list { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+#contact .ct__list dt { color: var(--color-4); margin-bottom: 6px; }
+#contact .ct__list dd { margin: 0; }
+#contact .ct__list .m-text { color: var(--color-4); }
+@media (max-width: 760px) { #contact .ct__grid, #contact .ct__list { grid-template-columns: 1fr; } }
+}

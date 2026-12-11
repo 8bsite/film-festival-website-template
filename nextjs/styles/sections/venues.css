@@ -1,0 +1,20 @@
+/* section:venues: from the HTML version's <style data-8b-part="section:venues"> block */
+@layer template.sections {
+#venues { padding-bottom: var(--space-2); }
+#venues .vn__stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 48px); overflow-x: clip; }
+#venues .vn__head { display: grid; grid-template-columns: auto 1fr; gap: 24px 40px; align-items: end; }
+#venues .vn__title { font-size: min(13vw, calc((100vw - 2 * var(--space-1)) / (var(--len) * 1.2))); }
+#venues .vn__lead { max-width: 22em; justify-self: end; padding-bottom: 0.4em; }
+#venues .vn__track { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-inline: var(--space-1); }
+#venues .vn__panel { display: grid; gap: 16px; align-content: start; }
+#venues .vn__photo { aspect-ratio: 16 / 10; border-radius: var(--radius-1); overflow: hidden; }
+#venues .vn__photo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.14); }
+#venues .vn__text { display: grid; gap: 8px; }
+#venues .vn__text .m-text-3, #venues .vn__text .m-text { color: var(--color-4); }
+#venues .vn__text .m-text { max-width: 30em; }
+@media (max-width: 760px) {
+  #venues .vn__head { grid-template-columns: 1fr; }
+  #venues .vn__lead { justify-self: start; }
+  #venues .vn__track { grid-template-columns: 1fr; gap: 32px; }
+}
+}

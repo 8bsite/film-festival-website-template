@@ -1,0 +1,9 @@
+/* scene:passes: from the HTML version's <style data-8b-part="scene:passes"> block */
+@layer template.scenes {
+[data-8b-live] #passes .ps__list > .ps__ticket { view-timeline: --passes-item block; view-timeline-inset: 0; }
+[data-8b-live] #passes .ps__list > .ps__ticket > .ps__stub { animation-name: passes-div-ps-stub-translate, passes-div-ps-stub-rotate-2; animation-timeline: --passes-item; animation-range: cover calc(100% - 106vh) cover calc(100% - 70vh); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); animation-fill-mode: both; transform: none; transform-origin: calc(100% + var(--i) * -100%) 0%; }
+[data-8b-live] #passes .ps__list > li:first-of-type > .ps__stub { animation-name: passes-div-ps-stub-translate, passes-div-ps-stub-rotate; }
+@keyframes passes-div-ps-stub-translate { 0% { translate: 0px 34px; } 100% { translate: 0px 0px; } }
+@keyframes passes-div-ps-stub-rotate { 0% { rotate: 7deg; } 100% { rotate: 0deg; } }
+@keyframes passes-div-ps-stub-rotate-2 { 0% { rotate: -7deg; } 100% { rotate: 0deg; } }
+}

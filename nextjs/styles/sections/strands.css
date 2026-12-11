@@ -1,0 +1,20 @@
+/* section:strands: from the HTML version's <style data-8b-part="section:strands"> block */
+@layer template.sections {
+#strands { padding-bottom: var(--space-2); }
+#strands .st__panel { padding: clamp(24px, 3vw, 40px) clamp(18px, 2.4vw, 32px) clamp(48px, 6vw, 88px); }
+#strands .st__head { display: grid; grid-template-columns: minmax(140px, 1fr) 2fr 1fr; gap: 24px; align-items: start; padding-bottom: clamp(40px, 6vw, 88px); }
+#strands .st__lead { max-width: 24em; }
+#strands .st__note { justify-self: end; color: var(--color-4); }
+#strands .st__list { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.3em; row-gap: 0.16em; font-family: var(--font-1); font-size: clamp(40px, 6.1vw, 92px); font-weight: 500; letter-spacing: -0.045em; line-height: 1.02; color: var(--color-4); }
+#strands .st__item { display: inline-flex; align-items: flex-start; gap: 0.12em; }
+#strands .st__item + .st__item::before { content: "/"; margin-right: 0.22em; color: var(--color-5); }
+#strands .st__cut { position: relative; display: inline-block; white-space: nowrap; }
+#strands .st__days { font-size: 11px; letter-spacing: 0.05em; margin-top: 0.6em; color: var(--color-4); white-space: nowrap; }
+@media (max-width: 760px) {
+  #strands .st__head { grid-template-columns: 1fr; gap: 12px; }
+  #strands .st__note { justify-self: start; }
+  #strands .st__list { display: grid; font-size: clamp(30px, 8.6vw, 44px); row-gap: 0.28em; }
+  #strands .st__item + .st__item::before { content: none; }
+  #strands .st__cut { white-space: normal; }
+}
+}

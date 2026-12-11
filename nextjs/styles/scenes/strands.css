@@ -1,0 +1,29 @@
+/* scene:strands: from the HTML version's <style data-8b-part="scene:strands"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #strands .st__low { position: absolute; left: 0; top: 0; clip-path: inset(50% 0 0 0); }
+}
+}
+@layer template.scenes {
+[data-8b-live] #strands { timeline-scope: --strands-t1, --strands-t2, --strands-t3, --strands-t4, --strands-t5, --strands-t6, --strands-t7, --strands-t8; }
+[data-8b-live] #strands .st__list > .st__item { view-timeline-inset: 0; }
+[data-8b-live] #strands .st__list > li:nth-of-type(1) { view-timeline: --strands-item block, --strands-t1 block; }
+[data-8b-live] #strands .st__list > li:nth-of-type(2) { view-timeline: --strands-item block, --strands-t2 block; }
+[data-8b-live] #strands .st__list > li:nth-of-type(3) { view-timeline: --strands-item block, --strands-t3 block; }
+[data-8b-live] #strands .st__list > li:nth-of-type(4) { view-timeline: --strands-item block, --strands-t4 block; }
+[data-8b-live] #strands .st__list > li:nth-of-type(5) { view-timeline: --strands-item block, --strands-t5 block; }
+[data-8b-live] #strands .st__list > li:nth-of-type(6) { view-timeline: --strands-item block, --strands-t6 block; }
+[data-8b-live] #strands .st__list > li:nth-of-type(7) { view-timeline: --strands-item block, --strands-t7 block; }
+[data-8b-live] #strands .st__list > li:nth-of-type(8) { view-timeline: --strands-item block, --strands-t8 block; }
+[data-8b-live] #strands .st__list > .st__item > .st__cut > span:nth-of-type(1) { animation-timeline: --strands-item; animation-range: cover 2vh cover calc(47% - 1.76vh), cover calc(47% - 1.76vh) cover calc(50% - 2vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1), linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #strands .st__list > .st__item > .st__cut > span:nth-child(2) { animation-timeline: --strands-item; animation-range: cover 2vh cover calc(47% - 1.76vh), cover calc(47% - 1.76vh) cover calc(50% - 2vh), cover calc(47% - 1.76vh) cover calc(50% - 2vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1), linear, linear; animation-fill-mode: both; transform: none; }
+@keyframes strands-span-st-name-translate { 0% { translate: calc(-1 * min(9vw, 120px)) 0px; } 100% { translate: 0px 0px; } }
+@keyframes strands-span-st-name-clippath { 0% { clip-path: inset(0% 0% 50%); } 99.998% { clip-path: inset(0% 0% 0.0833%); } 100% { clip-path: inset(0%); } }
+@keyframes strands-span-st-cut-span-st-name-translate { 0% { translate: min(9vw, 120px) 0px; } 100% { translate: 0px 0px; } }
+@keyframes strands-span-st-cut-span-st-name-opacity { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes strands-span-st-cut-span-st-name-visibility { 0% { visibility: visible; } 99.998% { visibility: visible; } 100% { visibility: hidden; } }
+[data-8b-live] #strands .st__list > li:nth-of-type(2n+1) > .st__cut > span:nth-of-type(1) { animation-name: strands-span-st-name-translate, strands-span-st-name-clippath; }
+[data-8b-live] #strands .st__list > li:nth-of-type(2n+2) > .st__cut > span:nth-of-type(1) { animation-name: strands-span-st-cut-span-st-name-translate, strands-span-st-name-clippath; }
+[data-8b-live] #strands .st__list > li:nth-of-type(2n+1) > .st__cut > span:nth-child(2) { animation-name: strands-span-st-cut-span-st-name-translate, strands-span-st-cut-span-st-name-opacity, strands-span-st-cut-span-st-name-visibility; }
+[data-8b-live] #strands .st__list > li:nth-of-type(2n+2) > .st__cut > span:nth-child(2) { animation-name: strands-span-st-name-translate, strands-span-st-cut-span-st-name-opacity, strands-span-st-cut-span-st-name-visibility; }
+}

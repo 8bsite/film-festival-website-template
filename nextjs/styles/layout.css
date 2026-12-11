@@ -1,0 +1,6 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+.wrap { padding-inline: var(--space-1); }
+.ruled { position: relative; }
+.ruled::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--color-6); transform-origin: left; transform: scaleX(var(--rule, 1)); }
+}

@@ -62,7 +62,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=film-
 ## Questions
 
 **Can a website for short films like this sell tickets or take submissions?**  
-Not as shipped. The two buy buttons and the Submit a film button open emails, and there is no form, cart or payment. Point them at your ticket shop and your submissions platform, such as FilmFreeway, or keep the mailto links for a small festival.
+Not as shipped. The two buy buttons and the Submit a film button open emails, and there is no form, cart or payment. Point them at your ticket shop and your submissions platform, such as FilmFreeway, or keep the mailto links for a small festival. The repository's nextjs folder holds the same festival page as a [free React JS template](https://8b.com/templates/free-react/), MIT licensed, with menus and tabs as client components.
 
 **Can I get a festival site like this without editing code?**  
 Yes. Write one sentence about your screenings and jury for [8B's AI website builder](https://8b.com/) and it creates a new site with a look of its own, not this template's. Pro, which adds hosting for publishing, HTML export and AI edits in chat, is $9 a month billed yearly. Designing and restyling cost nothing. It runs inside Claude and ChatGPT.
@@ -77,6 +77,15 @@ Choose it when the festival sells a short run of days, passes and entries, and t
 ## Before you publish
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/film-festival-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

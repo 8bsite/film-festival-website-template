@@ -1,0 +1,6 @@
+/* scene:jury: from the HTML version's <style data-8b-part="scene:jury"> block */
+@layer template.scenes {
+[data-8b-live] #jury .jr__grid { view-timeline: --jury-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #jury .jr__grid > .jr__card > .jr__photo > img { animation-name: jury-figure-jr-photo-img-filter; animation-timeline: --jury-t1; animation-range: cover calc(12vh - 14.9159vh * var(--i) + 17.757% * var(--i)) cover calc(46.729% + 17.757% * var(--i) - 27.2523vh - 14.9159vh * var(--i)); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); animation-fill-mode: both; }
+@keyframes jury-figure-jr-photo-img-filter { 0% { filter: invert(1) grayscale(1) contrast(1.15); } 100% { filter: invert(0) grayscale(0) contrast(1); } }
+}

@@ -1,0 +1,19 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #000000;
+  --color-2: #ffffff;
+  --color-3: #0f0f0f;
+  --color-4: #a8a8a8;
+  --color-5: #4f4f4f;
+  --color-6: #272727;
+  --color-7: #ff5b1f;
+  --font-1: "Stack Sans Headline", "Stack Sans Headline Fallback", Arial, sans-serif;
+  --font-2: "Stack Sans Text", "Stack Sans Text Fallback", Arial, sans-serif;
+  --font-3: "Stack Sans Notch", "Stack Sans Notch Fallback", Arial, sans-serif;
+  --radius-1: 8px;
+  --radius-2: 999px;
+  --space-1: clamp(16px, 2.2vw, 28px);
+  --space-2: clamp(96px, 12vw, 176px);
+}
+}

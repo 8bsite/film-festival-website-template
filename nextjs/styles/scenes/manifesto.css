@@ -1,0 +1,6 @@
+/* scene:manifesto: from the HTML version's <style data-8b-part="scene:manifesto"> block */
+@layer template.scenes {
+[data-8b-live] #manifesto .mf__statement { view-timeline: --manifesto-statement block; view-timeline-inset: 0; }
+[data-8b-live] #manifesto .mf__statement .w { --manifesto-steps: calc(1 + 0.3 * var(--n)); --manifesto-at: calc(0.3 * var(--i) / var(--manifesto-steps)); --manifesto-to: calc((0.3 * var(--i) + 1.3) / var(--manifesto-steps)); animation-name: manifesto-word; animation-timeline: --manifesto-statement; animation-range: cover calc(20vh + var(--manifesto-at) * (100% - 84vh)) cover calc(20vh + var(--manifesto-to) * (100% - 84vh)); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes manifesto-word { 0% { color: var(--color-5); } 38.4615% { color: var(--color-7); } 100% { color: var(--color-2); } }
+}

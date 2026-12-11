@@ -1,0 +1,19 @@
+/* section:site-nav: from the HTML version's <style data-8b-part="section:site-nav"> block */
+@layer template.sections {
+#site-nav { position: fixed; z-index: 50; inset: 0 0 auto 0; display: flex; align-items: center; gap: 24px; height: 68px; padding-inline: var(--space-1); transition: transform .5s cubic-bezier(.2, .7, .1, 1), background-color .4s; }
+#site-nav.is-scrolled { background: color-mix(in srgb, var(--color-1) 92%, transparent); }
+#site-nav.is-hidden:not(.is-open):not(:focus-within) { transform: translateY(-105%); }
+#site-nav > nav { flex: 1; }
+#site-nav .nav__logo { font-family: var(--font-1); font-size: 22px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
+#site-nav .nav__list { display: flex; flex: 1; justify-content: center; gap: clamp(18px, 3.4vw, 52px); }
+#site-nav .nav__item a { padding-block: 6px; }
+#site-nav .nav__menu { display: none; }
+@media (max-width: 900px) {
+  #site-nav .nav__menu { display: inline-flex; margin-left: auto; position: relative; z-index: 2; }
+  #site-nav .nav__cta { display: none; }
+  #site-nav .nav__logo { position: relative; z-index: 2; }
+  #site-nav .nav__list { position: fixed; inset: 0; z-index: 1; display: none; flex-direction: column; justify-content: center; gap: 6px; padding: 88px var(--space-1) 40px; background: var(--color-1); }
+  #site-nav.is-open .nav__list { display: flex; }
+  #site-nav .nav__item a { font-family: var(--font-1); font-size: clamp(40px, 12vw, 64px); font-weight: 600; letter-spacing: -0.04em; text-transform: none; line-height: 1.05; }
+}
+}

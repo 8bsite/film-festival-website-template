@@ -1,0 +1,15 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { padding-bottom: var(--space-2); }
+#faq .fq__title { font-size: min(14vw, calc((100vw - 2 * var(--space-1)) / (var(--len) * 0.58))); padding-bottom: clamp(28px, 4vw, 48px); }
+#faq .fq__body { display: grid; grid-template-columns: minmax(160px, 1fr) 3fr; gap: 24px; }
+#faq .fq__note { color: var(--color-4); padding-top: 22px; }
+#faq .fq__item { padding-block: 4px; }
+#faq .fq__item:last-child { border-bottom: 1px solid var(--color-6); }
+#faq .fq__q { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 18px 0; cursor: pointer; list-style: none; }
+#faq .fq__q::-webkit-details-marker { display: none; }
+#faq .fq__q::after { content: "+"; font-family: var(--font-1); font-size: 32px; line-height: 1; transition: transform .35s cubic-bezier(.2, .7, .1, 1); }
+#faq .fq__item[open] .fq__q::after { transform: rotate(45deg); }
+#faq .fq__a { max-width: 40em; padding-bottom: 22px; color: var(--color-4); }
+@media (max-width: 760px) { #faq .fq__body { grid-template-columns: 1fr; gap: 0; } #faq .fq__note { padding-top: 0; } }
+}

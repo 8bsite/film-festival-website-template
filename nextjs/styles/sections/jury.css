@@ -1,0 +1,14 @@
+/* section:jury: from the HTML version's <style data-8b-part="section:jury"> block */
+@layer template.sections {
+#jury { padding-block: var(--space-2); }
+#jury .jr__head { display: grid; gap: 24px; padding-bottom: clamp(32px, 4vw, 56px); }
+#jury .jr__title { font-size: min(13vw, calc((100vw - 2 * var(--space-1)) / (var(--len) * 0.58))); }
+#jury .jr__lead { max-width: 30em; margin-left: calc(25% + 6px); }
+#jury .jr__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px 20px; }
+#jury .jr__card { display: grid; gap: 8px; align-content: start; }
+#jury .jr__photo { aspect-ratio: 3 / 4; border-radius: var(--radius-1); overflow: hidden; margin-bottom: 8px; background: var(--color-3); }
+#jury .jr__photo img { width: 100%; height: 100%; object-fit: cover; }
+#jury .jr__role { color: var(--color-4); }
+#jury .jr__quote { color: var(--color-4); max-width: 22em; }
+@media (max-width: 900px) { #jury .jr__grid { grid-template-columns: repeat(2, 1fr); } #jury .jr__lead { margin-left: 0; } }
+}

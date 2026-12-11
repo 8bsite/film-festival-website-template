@@ -1,0 +1,20 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #opening .op__stage { position: sticky; top: 0; }
+  [data-8b-live] #opening .op__film { visibility: hidden; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #opening { --opening-stage: max(100svh, 560px); --opening-ease: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); view-timeline: --opening-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #opening .op-cut, [data-8b-live] #opening .op__info, [data-8b-live] #opening .op-window__word, [data-8b-live] #opening .op-window { animation-timeline: --opening-t1; animation-fill-mode: both; }
+[data-8b-live] #opening .op-cut { animation-name: opening-span-op-cut-translate, opening-span-op-cut-opacity; animation-range: cover 100vh cover calc(100vh + 0.4 * var(--opening-stage)); animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); transform: none; }
+[data-8b-live] #opening .op__info { animation-name: opening-div-op-info-translate, opening-span-op-cut-opacity; animation-range: cover 100vh cover calc(100vh + 0.24 * var(--opening-stage)); animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); transform: none; }
+[data-8b-live] #opening .op-window__word { animation-name: opening-span-op-window-word-scale, opening-span-op-cut-opacity; animation-range: cover calc(100vh + 0.02 * var(--opening-stage)) cover calc(100vh + 0.62 * var(--opening-stage)), cover calc(100vh + 0.3 * var(--opening-stage)) cover calc(100vh + 0.6 * var(--opening-stage)); animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0), cubic-bezier(0.3333, 0, 0.6667, 0.3333); transform: none; transform-origin: 33% 58%; }
+[data-8b-live] #opening .op-window { animation-name: opening-span-op-window-clippath; animation-range: cover calc(100vh + 0.04 * var(--opening-stage)) cover calc(100vh + 0.66 * var(--opening-stage)); animation-timing-function: var(--opening-ease); }
+@keyframes opening-span-op-cut-translate { 0% { translate: 0px 0px; } 100% { translate: -60% 0px; } }
+@keyframes opening-span-op-cut-opacity { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes opening-div-op-info-translate { 0% { translate: 0px 0px; } 100% { translate: 0px 8vh; } }
+@keyframes opening-span-op-window-word-scale { 0% { scale: 1; } 100% { scale: 3.4; } }
+@keyframes opening-span-op-window-clippath { 0% { clip-path: inset(2px); } 100% { clip-path: inset(var(--opening-top) var(--opening-right) var(--opening-bottom) var(--opening-left)); } }
+}
