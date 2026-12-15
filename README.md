@@ -10,7 +10,7 @@ Film festival website template: one free HTML file with no JavaScript libraries,
 
 <p align="center"><a href="https://8bsite.github.io/film-festival-website-template/"><img src="previews/scroll.gif" alt="Film festival website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -68,7 +68,7 @@ Not as shipped. The two buy buttons and the Submit a film button open emails, an
 Yes. Write one sentence about your screenings and jury for [8B's AI website builder](https://8b.com/) and it creates a new site with a look of its own, not this template's. Pro, which adds hosting for publishing, HTML export and AI edits in chat, is $9 a month billed yearly. Designing and restyling cost nothing. It runs inside Claude and ChatGPT.
 
 **Is it usable on a phone, in any browser, and for visitors who ask for reduced motion?**  
-Yes. Under 900px the nav collapses into a full-screen menu. Browsers without scroll-driven animation support, Firefox today, get the finished layout and ordinary scrolling, with only the title's load-in and the still's slow drift; reduced motion drops those too. Without JavaScript the menu button and price switch stop working, standard prices stay and the FAQ still opens.
+Yes. Under 900px the nav collapses into a full-screen menu. Browsers without scroll-driven animation support, older browsers, get the finished layout and ordinary scrolling, with only the title's load-in and the still's slow drift; reduced motion drops those too. Without JavaScript the menu button and price switch stop working, standard prices stay and the FAQ still opens.
 
 ## Is it the right base?
 
@@ -89,9 +89,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 91 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 91 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 79 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 79 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 
